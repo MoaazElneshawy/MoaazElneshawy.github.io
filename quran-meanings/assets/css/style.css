@@ -352,3 +352,7 @@ section { padding: 3.5rem 0; }
 .doc p, .doc li { color: var(--text); }
 .doc ul { padding-inline-start: 1.4rem; margin: 0.5rem 0; }
 .doc .muted { color: var(--muted); }
+
+/* Each screenshot has a dark and a light capture; show the one matching the page theme. */
+:root[data-theme="light"] .shot-dark,
+:root:not([data-theme="light"]) .shot-light { display: none; }
