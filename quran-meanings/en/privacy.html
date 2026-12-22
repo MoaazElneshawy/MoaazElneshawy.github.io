@@ -45,7 +45,6 @@
 <li>We never sell your data or share it for marketing.</li>
 <li>We use Google's Firebase for usage statistics and crash reports, solely to improve the app and fix its bugs, and to send occasional general notifications (for example, when a new version is released).</li>
 <li>Your approximate location is used only to fetch prayer times, and only if you choose that yourself.</li>
-<li>The microphone is used only for Recite from memory; your voice is processed on your device itself, never recorded or sent.</li>
 <li>The app's content (the Quran, tafsir, word meanings, and azkar) is bundled inside the app and works offline.</li>
 </ul>
 <h2 id="usage-statistics-firebase-analytics">Usage statistics (Firebase Analytics)</h2>
@@ -53,7 +52,7 @@
 <ul>
 <li>Which screens are opened and general in-app events (for example, opening the surah list or the Settings screen). Ayah text, search queries, and bookmark contents are never sent.</li>
 <li>Device model, operating-system version, app version, and the app language you chose (Arabic or English).</li>
-<li>Country-level region, which Google's servers infer from the IP address at the time of sending.</li>
+<li>Your approximate region (country and city), which Google's servers infer from the IP address at the time of sending.</li>
 <li>The Firebase installation ID: a random identifier for this installation only. It is not linked to your name or any account and changes when you reinstall the app.</li>
 </ul>
 <h2 id="crash-reports-firebase-crashlytics">Crash reports (Firebase Crashlytics)</h2>
@@ -69,8 +68,9 @@
 <h2 id="location-prayer-times">Location (prayer times)</h2>
 <p>The whole app works without your location. On the Prayer Times screen you can pick a city from the list manually, or tap "Use my location". The app asks for the location permission only when you tap that button. Once it is granted, the app may read your location again while it is open (never in the background) if no city has been saved yet. When your location is used:</p>
 <ul>
-<li>The app asks for the approximate (city-level) location permission. On Android versions older than Android 12 the system may rely on GPS to supply the location, but the purpose and use do not change.</li>
+<li>The app asks for the approximate (city-level) location permission. On Android 12 and later the system may use GPS to find it, but it still gives the app only the approximate location; the purpose and use do not change.</li>
 <li>Your coordinates are sent to the AlAdhan service (api.aladhan.com) to fetch prayer times for your area; that service's own privacy policy applies to it.</li>
+<li>To show the name of your city, the app passes the same coordinates to your device's own place-name service, which is run by Google or the device maker on Android and by Apple on iOS.</li>
 <li>We do not store your coordinates on any server of ours. The resulting prayer times and the last location used are saved locally on your device so the screen works offline.</li>
 <li>You can revoke the location permission at any time in your device settings; the rest of the app keeps working as usual.</li>
 </ul>
@@ -84,10 +84,8 @@
 <p>"Suggest or report a problem" in Settings, and the report link in the share sheet, open a form in your device's browser on Tally (tally.so), a form service we use. To help us understand the report, the app fills in where you opened it from (for example, the surah and ayah number), the app version, and your device's operating system and its version. The rest is what you write yourself: your message, a screenshot if you attach one, and your email address only if you want a reply. Tally receives those details and your device's IP address as soon as the form opens. What you write or attach reaches us only when you submit the form, and we use it only to answer you and improve the app. Tally's own privacy policy applies to its website.</p>
 <h2 id="web-search">Web search</h2>
 <p>On the word-search screen, the "Search the web" button opens your device's browser on Google search results for the word you typed. At that point you have left the app for Google's website, and Google's privacy policy applies. The app itself does not send your query to any server.</p>
-<h2 id="microphone-recite-from-memory">Microphone (Recite from memory)</h2>
-<p>The app asks for the microphone permission only when you open Recite from memory. Your voice is processed on your device itself by a listening model built into the app (from Quran-Lab); it is never recorded, stored or sent anywhere, and listening stops when you leave the Recite from memory screen or the app. We only count how often a recitation is started and completed (surah number, word and hint counts), as part of the usage statistics above, with no audio and no text. When you open Recite from memory, the app also reads a small text file from our website at moaazelneshawy.github.io that says whether the feature is available; as with any request over the internet, that server (GitHub Pages) sees your device's IP address, and the app sends no identifier or other data.</p>
 <h2 id="data-stored-on-your-device">Data stored on your device</h2>
-<p>Your preferences are saved locally on your device: language, theme, text size, reading position, bookmarks, notification settings, a cached copy of prayer times, your Recite from memory history, and any mushaf fonts and recitations you downloaded. All of it is deleted when you uninstall the app.</p>
+<p>Your preferences are saved locally on your device: language, theme, text size, reading position, bookmarks, notification settings, a cached copy of prayer times, and any mushaf fonts and recitations you downloaded. All of it is deleted when you uninstall the app.</p>
 <ul>
 <li>On Android, your preferences are included in Android Auto Backup to your own Google account, encrypted, and we have no access to them.</li>
 <li>On iOS, the app's data is included in your device backup (iCloud or computer).</li>
@@ -100,14 +98,13 @@
 <li>To stop usage statistics and crash reports: uninstall the app. There is currently no in-app switch to turn them off.</li>
 <li>To stop general notifications: turn off notifications for the app in your device settings (on Android you can turn off just the "Public Notifications" category).</li>
 <li>To stop location use: revoke the location permission in your device settings, or pick a city manually.</li>
-<li>To stop microphone use: revoke the microphone permission in your device settings.</li>
 <li>To stop backup: disable it for the app in Android or iCloud settings.</li>
 <li>To request deletion of the data associated with your installation in Firebase: email us at the address below.</li>
 </ul>
 <h2 id="changes-to-this-policy">Changes to this policy</h2>
 <p>If anything material changes, we will publish the updated version on this page and update the effective date.</p>
 <h2 id="contact">Contact</h2>
-<p>For any privacy questions, contact us: <a id="contact-email" href="#">email</a></p>
+<p>For any privacy questions, contact us: <a id="contact-email" href="https://tally.so/r/7XZNPz">email</a>, or through <a href="https://tally.so/r/7XZNPz">the report form</a>.</p>
 </main>
 
 <footer class="site-footer">
